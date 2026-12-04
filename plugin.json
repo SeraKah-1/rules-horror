@@ -1,22 +1,27 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-  "name": "rules-horror",
-  "version": "2.0.0",
-  "description": "Permainan horor interaktif berbahasa Indonesia dengan dunia persisten, narator yang bisa keliru, dan konsekuensi berbasis simulasi.",
-  "repository": "https://github.com/SeraKah-1/rules-horror",
+  "author": {
+    "name": "Honor Johnson",
+    "email": "00-causes-yarrow+v5d5x5@icloud.com"
+  },
+  "description": "Permainan horor interaktif berbahasa Indonesia tanpa skrip, dengan Horror Director aktif, aturan yang mungkin bohong, narator tidak andal dan checkpoint teks.",
   "extensions": {
     "com.openai": {
       "interface": {
-        "displayName": "Rules Horror",
-        "shortDescription": "Horor interaktif persisten",
-        "longDescription": "Mainkan kampanye horor berbahasa Indonesia dengan dunia yang berkembang mengikuti tindakan pemain. Mulai dengan Quick Start, atur kampanye sendiri, atau lanjutkan dari simpanan. Intelligent UI digunakan jika tersedia. Mesin simpan Python mendukung audit, pemulihan snapshot, dan ekspor cadangan.",
         "category": "Entertainment",
         "defaultPrompt": [
           "Mulai Rules Horror dengan Quick Start.",
           "Buat kampanye Rules Horror dengan pengaturan khusus.",
           "Lanjutkan kampanye Rules Horror."
-        ]
+        ],
+        "developerName": "Honor Johnson",
+        "displayName": "Rules Horror",
+        "longDescription": "Horor interaktif dengan dunia yang berkembang, aturan yang mungkin bohong dan konsekuensi kausal. Main langsung di chat tanpa skrip, dengan checkpoint teks manual dan UI native bila tersedia.",
+        "shortDescription": "Horor interaktif tanpa skrip"
       }
     }
-  }
+  },
+  "name": "rules-horror",
+  "repository": "https://github.com/SeraKah-1/rules-horror",
+  "version": "2.1.0"
 }

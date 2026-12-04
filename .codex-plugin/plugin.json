@@ -1,0 +1,25 @@
+{
+  "interface": {
+    "category": "Entertainment",
+    "defaultPrompt": [
+      "Mulai Rules Horror dengan Quick Start.",
+      "Buat kampanye Rules Horror dengan pengaturan khusus.",
+      "Lanjutkan kampanye Rules Horror."
+    ],
+    "developerName": "Honor Johnson",
+    "displayName": "Rules Horror",
+    "longDescription": "Horor interaktif dengan dunia yang berkembang, aturan yang mungkin bohong dan konsekuensi kausal. Main langsung di chat tanpa skrip, dengan checkpoint teks manual dan UI native bila tersedia.",
+    "shortDescription": "Horor interaktif tanpa skrip",
+    "capabilities": []
+  },
+  "name": "rules-horror",
+  "version": "2.1.0",
+  "description": "Permainan horor interaktif berbahasa Indonesia tanpa skrip, dengan Horror Director aktif, aturan yang mungkin bohong, narator tidak andal dan checkpoint teks.",
+  "author": {
+    "name": "Honor Johnson",
+    "email": "00-causes-yarrow+v5d5x5@icloud.com"
+  },
+  "keywords": [],
+  "repository": "https://github.com/SeraKah-1/rules-horror",
+  "skills": "./skills"
+}

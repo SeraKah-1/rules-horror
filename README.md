@@ -1,15 +1,4 @@
-# Rules Horror v2.0
+# Rules Horror v2.1
+Pure skill untuk bermain langsung melalui ChatGPT tanpa Python, script, server, MCP atau runtime lokal. Panggil Rules Horror, Quick Start, Custom atau /continue. Referensi menjaga Horror Director, pilihan bebas, aturan yang mungkin palsu, persepsi tidak andal, konsekuensi dan pacing. UI native opsional; teks selalu cukup.
 
-Plugin ChatGPT untuk bermain horor berbahasa Indonesia. Dunia mengikuti sebab-akibat, informasi yang diterima karakter bisa keliru, dan konsekuensi mengikuti kondisi dunia.
-
-Pilih **Rules Horror** di ChatGPT dan ketik `Mulai Rules Horror` untuk bermain. Ketik `Rules Horror custom` untuk mengatur kampanye atau `/continue` untuk lanjut. Pakai `/save` untuk mengekspor cadangan kampanye. Jika sesi baru kehilangan akses ke simpanan, unggah cadangan itu saat melanjutkan.
-
-[Instruksi GM](skills/rules-horror/SKILL.md) dan [panduan skill](skills/rules-horror/README.md) ada di dalam paket. Intelligent UI dan penyimpanan mengikuti kemampuan sesi ChatGPT yang menjalankan permainan. [Panduan penyimpanan](skills/rules-horror/refs/storage.md)
-
-## Mengemas plugin
-
-Dari direktori repo, jalankan perintah berikut untuk membuat arsip dengan manifes di akar.
-
-```sh
-zip -r ../rules-horror-plugin.zip plugin.json skills -x '*/__pycache__/*' '*.pyc'
-```
+/save menawarkan checkpoint teks publik atau lengkap (mengandung spoiler); simpan sendiri sebelum pindah sesi. /continue memakai riwayat yang masih tersedia atau checkpoint. /audit hanya pemeriksaan konsistensi naratif. Tidak ada autosave cloud, RNG terverifikasi, transaksi atomik atau jaminan anti-reroll. Backup lama dapat digunakan bila data terbaca tanpa kode; simpan ZIP asli. Lihat refs/storage.md. Pengujian perilaku adalah skenario manual, belum hasil uji live.
